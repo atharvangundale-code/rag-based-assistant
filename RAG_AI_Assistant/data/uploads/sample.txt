@@ -1,0 +1,6 @@
+
+    Retrieval Augmented Generation combines information
+    retrieval with generative AI. It allows an AI assistant
+    to answer questions using external documents.
+    Vector embeddings represent text as numerical vectors.
+    

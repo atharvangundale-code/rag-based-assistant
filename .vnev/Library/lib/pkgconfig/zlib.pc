@@ -1,0 +1,13 @@
+prefix=A:/Python projects/A Practice Cources/vnev/Library
+exec_prefix=A:/Python projects/A Practice Cources/vnev/Library
+libdir=A:/Python projects/A Practice Cources/vnev/Library/lib
+sharedlibdir=A:/Python projects/A Practice Cources/vnev/Library/lib
+includedir=A:/Python projects/A Practice Cources/vnev/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
